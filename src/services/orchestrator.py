@@ -1,6 +1,6 @@
-from typing import List, Dict, Any, Optional
+from typing import Optional
 from src.core.interfaces.ports import ISkillStore, ILLMClient, IRunner, IMCPClient
-from src.core.schemas.models import AgentState, Action, Observation, ActionType
+from src.core.schemas.models import AgentState, Action, Observation
 import logging
 
 logger = logging.getLogger(__name__)

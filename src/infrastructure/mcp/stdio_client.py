@@ -1,7 +1,6 @@
 import json
 import asyncio
-import subprocess
-from typing import Dict, Any, Optional
+from typing import Optional
 from src.core.interfaces.ports import IMCPClient
 from src.core.schemas.models import Observation
 

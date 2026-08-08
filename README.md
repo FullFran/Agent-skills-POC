@@ -1,5 +1,8 @@
 # Agent Skills POC - Clean Architecture 🚀
 
+[![CI](https://github.com/FullFran/Agent-skills-POC/actions/workflows/ci.yml/badge.svg)](https://github.com/FullFran/Agent-skills-POC/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Prueba de Concepto (POC) para un agente de IA modular basado en **Agent Skills** y **Clean Architecture**. Diseñado para entender profundamente el modelo agentic sin depender de frameworks comerciales.
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
