@@ -4,7 +4,7 @@
 MAX_STEPS = 6  # Máximo de ciclos Decidir -> Ejecutar -> Observar
 MAX_TOOL_CALLS = 10
 SKILL_TIMEOUT = 30  # segundos
-MCP_TIMEOUT = 60    # segundos
+MCP_TIMEOUT = 60  # segundos
 
 # Seguridad
 ALLOW_DESTRUCTIVE_ACTIONS = False  # En POC, siempre False

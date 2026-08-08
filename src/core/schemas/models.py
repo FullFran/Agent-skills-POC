@@ -1,4 +1,6 @@
+from enum import Enum
 from typing import List, Dict, Any, Optional
+
 from pydantic import BaseModel, Field
 
 
@@ -19,9 +21,6 @@ class SkillDoc(BaseModel):
     references: List[str] = Field(
         default_factory=list
     )  # Nivel 3: Links a otros archivos
-
-
-from enum import Enum
 
 
 class ActionType(str, Enum):
